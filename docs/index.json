@@ -1,0 +1,239 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH Plugins by Owen Zhao",
+    "zh": "DSH 插件 · Owen Zhao"
+  },
+  "description": {
+    "en": "Six small plugins for DeepSeek Harness.",
+    "zh": "六个为 DeepSeek Harness 写的小插件。"
+  },
+  "metadata": {
+    "categories": {
+      "interface": {
+        "title": {
+          "en": "Interface",
+          "zh": "界面"
+        }
+      },
+      "workflow": {
+        "title": {
+          "en": "Workflow",
+          "zh": "工作流"
+        }
+      },
+      "usage": {
+        "title": {
+          "en": "Usage",
+          "zh": "用量"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-composer-enter",
+      "title": {
+        "en": "Composer Enter",
+        "zh": "回车换行"
+      },
+      "description": {
+        "en": "A bare Enter inserts a line break, Cmd/Ctrl+Enter sends; also guards against stray IME submissions.",
+        "zh": "回车只换行，⌘/Ctrl+Enter 发送；也挡住输入法转录触发的误提交。"
+      },
+      "icon": "icons/composer-enter.svg",
+      "author": "Zhao Xin",
+      "homepage": "https://owenzhao.github.io/dsh-plugins/#dsh-plugin-composer-enter",
+      "repository": {
+        "url": "https://github.com/owenzhao/dsh-plugin-composer-enter"
+      },
+      "metadata": {
+        "category": "interface"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797288351,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/owenzhao/dsh-plugin-composer-enter",
+            "commit": "665ff52b3a26d8b8f8da289cd3c7513edc4c1cde"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-desktop-notify",
+      "title": {
+        "en": "Desktop notifications",
+        "zh": "桌面通知"
+      },
+      "description": {
+        "en": "Desktop notifications for a finished turn, a pending question or an approval — click to jump to that reply.",
+        "zh": "一轮跑完、被提问、等我审批时发桌面通知；点通知直接跳到那一轮回复。"
+      },
+      "icon": "icons/desktop-notify.svg",
+      "author": "Zhao Xin",
+      "homepage": "https://owenzhao.github.io/dsh-plugins/#dsh-plugin-desktop-notify",
+      "repository": {
+        "url": "https://github.com/owenzhao/dsh-plugin-desktop-notify"
+      },
+      "metadata": {
+        "category": "interface"
+      },
+      "versions": [
+        {
+          "version": "0.4.4",
+          "publishTimestamp": 1797288351,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/owenzhao/dsh-plugin-desktop-notify",
+            "commit": "ce5edc6182270fbcf74a8d1821f9672f40fe8cdb"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-minimax-usage",
+      "title": {
+        "en": "MiniMax usage",
+        "zh": "MiniMax 用量"
+      },
+      "description": {
+        "en": "Shows MiniMax usage next to the model name in the DSH composer: the 5-hour and weekly limits.",
+        "zh": "在输入框的模型名旁显示 MiniMax 用量：5 小时限额与周限额。"
+      },
+      "icon": "icons/minimax-usage.svg",
+      "author": "Zhao Xin",
+      "homepage": "https://owenzhao.github.io/dsh-plugins/#dsh-plugin-minimax-usage",
+      "repository": {
+        "url": "https://github.com/owenzhao/dsh-plugin-minimax-usage"
+      },
+      "metadata": {
+        "category": "usage"
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1797288351,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/owenzhao/dsh-plugin-minimax-usage",
+            "commit": "25353cf2b68bb84d4d64ae7e9228508130e98e3c"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-model-quick-select",
+      "title": {
+        "en": "Model quick select",
+        "zh": "模型快捷选择"
+      },
+      "description": {
+        "en": "A model menu with Pinned and Frequently used sections on top; reasoning effort is remembered per model.",
+        "zh": "把模型菜单换成「置顶」和「常用」，思考强度按模型分别记住。"
+      },
+      "icon": "icons/model-quick-select.svg",
+      "author": "Zhao Xin",
+      "homepage": "https://owenzhao.github.io/dsh-plugins/#dsh-plugin-model-quick-select",
+      "repository": {
+        "url": "https://github.com/owenzhao/dsh-plugin-model-quick-select"
+      },
+      "metadata": {
+        "category": "interface"
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1797288351,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/owenzhao/dsh-plugin-model-quick-select",
+            "commit": "1729c73f49d000034eafaef9271bbd23ac327119"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-reply-language",
+      "title": {
+        "en": "Reply language",
+        "zh": "回复语言"
+      },
+      "description": {
+        "en": "Makes the language chosen in Settings govern the model's reply language too.",
+        "zh": "让「设置 → 语言」也决定模型的回复语言。"
+      },
+      "icon": "icons/reply-language.svg",
+      "author": "Zhao Xin",
+      "homepage": "https://owenzhao.github.io/dsh-plugins/#dsh-plugin-reply-language",
+      "repository": {
+        "url": "https://github.com/owenzhao/dsh-plugin-reply-language"
+      },
+      "metadata": {
+        "category": "workflow"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797288351,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/owenzhao/dsh-plugin-reply-language",
+            "commit": "566d8d9ab0c047a2354a70da1bc0ec53098de297"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-session-tags",
+      "title": {
+        "en": "Session tags",
+        "zh": "会话标签"
+      },
+      "description": {
+        "en": "Coloured session tags defined as a named set and synced across windows and devices.",
+        "zh": "给会话打彩色标签：名字和颜色一套定义，跨窗口和设备同步。"
+      },
+      "icon": "icons/session-tags.svg",
+      "author": "Zhao Xin",
+      "homepage": "https://owenzhao.github.io/dsh-plugins/#dsh-plugin-session-tags",
+      "repository": {
+        "url": "https://github.com/owenzhao/dsh-plugin-session-tags"
+      },
+      "metadata": {
+        "category": "workflow"
+      },
+      "versions": [
+        {
+          "version": "0.4.1",
+          "publishTimestamp": 1797288351,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/owenzhao/dsh-plugin-session-tags",
+            "commit": "2d44102eb3369a98b8c68c1bf613d29d3a79f246"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+# DSH Plugins
+
+[English](./README.en.md) | 简体中文
+
+我为 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 写的插件合集。每个插件一个独立仓库，MIT 许可。
+
+**在线总览 → [owenzhao.github.io/dsh-plugins](https://owenzhao.github.io/dsh-plugins/)**
+
+| 插件 | 做什么 |
+| --- | --- |
+| [**dsh-plugin-composer-enter**](https://github.com/owenzhao/dsh-plugin-composer-enter) | 回车只换行，⌘/Ctrl+Enter 发送；也挡住输入法转录触发的误提交。 |
+| [**dsh-plugin-desktop-notify**](https://github.com/owenzhao/dsh-plugin-desktop-notify) | 一轮跑完、被提问、等我审批时发桌面通知，点通知直接跳到那一轮回复。 |
+| [**dsh-plugin-minimax-usage**](https://github.com/owenzhao/dsh-plugin-minimax-usage) | 在输入框的模型名旁显示 MiniMax 的 5 小时限额与周限额。 |
+| [**dsh-plugin-model-quick-select**](https://github.com/owenzhao/dsh-plugin-model-quick-select) | 把模型菜单换成「置顶」和「常用」，思考强度按模型分别记住。 |
+| [**dsh-plugin-reply-language**](https://github.com/owenzhao/dsh-plugin-reply-language) | 让「设置 → 语言」也决定模型的回复语言。 |
+| [**dsh-plugin-session-tags**](https://github.com/owenzhao/dsh-plugin-session-tags) | 给会话打彩色标签：名字和颜色一套定义，跨窗口和设备同步。 |
+
+## 安装
+
+在 DSH 的 **插件** 页面点安装，填 GitHub 仓库地址；或者用命令行（把 `<profile>` 换成你在用的 profile）：
+
+```sh
+dsh plugin --profile <profile> add github:owenzhao/dsh-plugin-composer-enter
+```
+
+每个插件的 README 都有自己更详细的安装说明。
+
+### 通过插件索引安装
+
+这个仓库也发布了 DSH 的插件索引（format 1）：
+
+```text
+https://owenzhao.github.io/dsh-plugins/index.json
+```
+
+在 **插件** 页打开实验性的 **自定义插件索引**，然后到 **发现 → 添加索引源** 填上这个地址，就能一次看到这 6 个插件。索引里的版本直接指向各仓库的 Git commit。
+
+## 许可
+
+MIT，见 [LICENSE](./LICENSE)。

@@ -1,0 +1,40 @@
+# DSH Plugins
+
+[简体中文](./README.md) | English
+
+Plugins I made for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). Each plugin has its own repository and is MIT-licensed.
+
+**Online hub → [owenzhao.github.io/dsh-plugins](https://owenzhao.github.io/dsh-plugins/)**
+
+| Plugin | What it does |
+| --- | --- |
+| [**dsh-plugin-composer-enter**](https://github.com/owenzhao/dsh-plugin-composer-enter) | Enter inserts a line break; Cmd/Ctrl+Enter sends. Also blocks the stray IME submissions. |
+| [**dsh-plugin-desktop-notify**](https://github.com/owenzhao/dsh-plugin-desktop-notify) | Desktop notifications for a finished turn, a pending question or an approval — click to jump straight to that reply. |
+| [**dsh-plugin-minimax-usage**](https://github.com/owenzhao/dsh-plugin-minimax-usage) | Shows the MiniMax 5-hour and weekly quotas next to the composer model name. |
+| [**dsh-plugin-model-quick-select**](https://github.com/owenzhao/dsh-plugin-model-quick-select) | Replaces the model menu with Pinned and Frequently used sections and remembers reasoning effort per model. |
+| [**dsh-plugin-reply-language**](https://github.com/owenzhao/dsh-plugin-reply-language) | Makes the language chosen in Settings govern the model's reply language too. |
+| [**dsh-plugin-session-tags**](https://github.com/owenzhao/dsh-plugin-session-tags) | Coloured session tags defined as a named set, synced across windows and devices. |
+
+## Install
+
+Open the **Plugins** page in DSH, choose install and enter the GitHub repository URL. Or use the command line (replace `<profile>` with your profile name):
+
+```sh
+dsh plugin --profile <profile> add github:owenzhao/dsh-plugin-composer-enter
+```
+
+Each plugin's README has its own detailed installation notes.
+
+### Through a plugin index
+
+This repository also publishes a DSH plugin index (format 1):
+
+```text
+https://owenzhao.github.io/dsh-plugins/index.json
+```
+
+Turn on the experimental **Custom plugin indexes** bundle on the **Plugins** page, then add the URL under **Discover → Add index source**. It lists all six plugins; every version points at a Git commit in its own repository.
+
+## License
+
+MIT — see [LICENSE](./LICENSE).
