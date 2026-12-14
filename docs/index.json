@@ -223,11 +223,11 @@
       "versions": [
         {
           "version": "0.4.2",
-          "publishTimestamp": 1797289655,
+          "publishTimestamp": 1797289848,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-session-tags",
-            "commit": "187e33891631ae0605c21f311347fafe84c375e6"
+            "commit": "bbe02f3afa48aabc4645bef808e396c248073a83"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
