@@ -4,7 +4,7 @@
 
 我为 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 写的插件合集。每个插件一个独立仓库，MIT 许可。
 
-**在线总览 → [owenzhao.github.io/dsh-plugins](https://owenzhao.github.io/dsh-plugins/)**
+**在线总览 → [owenzhao.github.io/dsh-plugins](https://owenzhao.github.io/dsh-plugins/)** · 右上角可切换中文 / English。插件界面跟随 DSH 的「设置 → 语言」。
 
 | 插件 | 做什么 |
 | --- | --- |

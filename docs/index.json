@@ -52,12 +52,12 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1797288351,
+          "version": "0.1.1",
+          "publishTimestamp": 1797289655,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-composer-enter",
-            "commit": "665ff52b3a26d8b8f8da289cd3c7513edc4c1cde"
+            "commit": "ad6aea22f8b704a58b232be356dd3a228e2715da"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -86,12 +86,12 @@
       },
       "versions": [
         {
-          "version": "0.4.4",
-          "publishTimestamp": 1797288351,
+          "version": "0.4.5",
+          "publishTimestamp": 1797289655,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-desktop-notify",
-            "commit": "ce5edc6182270fbcf74a8d1821f9672f40fe8cdb"
+            "commit": "05ab3edc88f41daa73caa43d11c95928acf432f4"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -120,12 +120,12 @@
       },
       "versions": [
         {
-          "version": "0.1.1",
-          "publishTimestamp": 1797288351,
+          "version": "0.1.2",
+          "publishTimestamp": 1797289655,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-minimax-usage",
-            "commit": "25353cf2b68bb84d4d64ae7e9228508130e98e3c"
+            "commit": "63ea3669198c8a016fcd54e5acfa62e4b7b2eae8"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -222,12 +222,12 @@
       },
       "versions": [
         {
-          "version": "0.4.1",
-          "publishTimestamp": 1797288351,
+          "version": "0.4.2",
+          "publishTimestamp": 1797289655,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-session-tags",
-            "commit": "2d44102eb3369a98b8c68c1bf613d29d3a79f246"
+            "commit": "187e33891631ae0605c21f311347fafe84c375e6"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"

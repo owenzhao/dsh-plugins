@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DSH Plugins · Owen Zhao</title>
-  <meta name="description" content="DeepSeek Harness 插件：桌面通知、会话标签、模型快捷选择、回复语言、MiniMax 用量、回车换行。">
+  <meta name="description" id="page-description" content="DeepSeek Harness 插件：桌面通知、会话标签、模型快捷选择、回复语言、MiniMax 用量、回车换行。">
   <meta property="og:title" content="DSH Plugins · Owen Zhao">
-  <meta property="og:description" content="六个为 DeepSeek Harness 写的小插件。">
+  <meta property="og:description" id="og-description" content="六个为 DeepSeek Harness 写的小插件。">
   <meta property="og:type" content="website">
   <link rel="icon" href="icons/session-tags.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -15,29 +15,30 @@
   <div class="wrap">
     <header class="masthead">
       <a class="brand" href="./">DSH <span>PLUGINS</span></a>
-      <nav aria-label="站点导航">
-        <a href="#plugins">插件</a>
-        <a href="#index">索引</a>
-        <a href="https://github.com/owenzhao" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <nav aria-label="站点导航" data-i18n-aria-label="nav.label">
+        <a href="#plugins" data-i18n="nav.plugins">插件</a>
+        <a href="#index" data-i18n="nav.index">索引</a>
+        <a href="https://github.com/owenzhao" target="_blank" rel="noopener noreferrer" data-i18n="nav.github">GitHub ↗</a>
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch to English">EN</button>
       </nav>
     </header>
 
     <main>
       <section class="hero">
         <p class="eyebrow">DeepSeek Harness · by Owen Zhao</p>
-        <h1>给 DSH 加一点<br><em>顺手的插件。</em></h1>
-        <p class="lede">六个为 DeepSeek Harness 写的小插件：从回车键、模型菜单和回复语言，到通知、会话标签和 MiniMax 用量。每个独立开源，装一个不绑一套。</p>
-        <div class="hero-meta" aria-label="项目概况">
-          <span>6 plugins</span>
-          <span>MIT license</span>
-          <span>dsh-plugin topic</span>
+        <h1><span data-i18n="hero.line1">给 DSH 加一点</span><br><em data-i18n="hero.line2">顺手的插件。</em></h1>
+        <p class="lede" data-i18n="hero.lede">六个为 DeepSeek Harness 写的小插件：从回车键、模型菜单和回复语言，到通知、会话标签和 MiniMax 用量。每个独立开源，装一个不绑一套。</p>
+        <div class="hero-meta" aria-label="项目概况" data-i18n-aria-label="hero.metaLabel">
+          <span data-i18n="hero.meta1">6 个插件</span>
+          <span data-i18n="hero.meta2">MIT 许可</span>
+          <span data-i18n="hero.meta3">dsh-plugin topic</span>
         </div>
       </section>
 
       <section id="plugins" aria-labelledby="plugins-title">
         <div class="section-head">
-          <h2 id="plugins-title">六个插件</h2>
-          <p>dsh-plugin-* · 各自独立仓库</p>
+          <h2 id="plugins-title" data-i18n="plugins.title">六个插件</h2>
+          <p data-i18n="plugins.sub">dsh-plugin-* · 各自独立仓库</p>
         </div>
 
         <div class="grid">
@@ -46,12 +47,12 @@
               <img src="icons/composer-enter.svg" alt="" width="46" height="46">
               <span class="num">01 / 06</span>
             </div>
-            <h3>回车换行<span class="en">Composer Enter</span></h3>
+            <h3><span data-i18n="card.composer.title">回车换行</span><span class="en" data-i18n="card.composer.alt">Composer Enter</span></h3>
             <p class="pkg">dsh-plugin-composer-enter</p>
-            <p>回车只换行，⌘/Ctrl+Enter 发送；也挡住输入法转录触发的误提交。</p>
+            <p data-i18n="card.composer.description">回车只换行，⌘/Ctrl+Enter 发送；也挡住输入法转录触发的误提交。</p>
             <div class="card-foot">
               <a href="https://github.com/owenzhao/dsh-plugin-composer-enter" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-              <button class="copy" type="button" data-copy="dsh plugin --profile desktop add dsh-plugin-composer-enter">复制安装命令</button>
+              <button class="copy" type="button" data-copy="dsh plugin --profile desktop add dsh-plugin-composer-enter" data-i18n="action.copyInstall">复制安装命令</button>
             </div>
           </article>
 
@@ -60,12 +61,12 @@
               <img src="icons/desktop-notify.svg" alt="" width="46" height="46">
               <span class="num">02 / 06</span>
             </div>
-            <h3>桌面通知<span class="en">Desktop notifications</span></h3>
+            <h3><span data-i18n="card.notify.title">桌面通知</span><span class="en" data-i18n="card.notify.alt">Desktop notifications</span></h3>
             <p class="pkg">dsh-plugin-desktop-notify</p>
-            <p>一轮跑完、被提问、等我审批时发桌面通知；点通知直接跳到那一轮回复。</p>
+            <p data-i18n="card.notify.description">一轮跑完、被提问、等我审批时发桌面通知；点通知直接跳到那一轮回复。</p>
             <div class="card-foot">
               <a href="https://github.com/owenzhao/dsh-plugin-desktop-notify" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-              <button class="copy" type="button" data-copy="dsh plugin --profile desktop add dsh-plugin-desktop-notify">复制安装命令</button>
+              <button class="copy" type="button" data-copy="dsh plugin --profile desktop add dsh-plugin-desktop-notify" data-i18n="action.copyInstall">复制安装命令</button>
             </div>
           </article>
 
@@ -74,12 +75,12 @@
               <img src="icons/minimax-usage.svg" alt="" width="46" height="46">
               <span class="num">03 / 06</span>
             </div>
-            <h3>MiniMax 用量<span class="en">MiniMax usage</span></h3>
+            <h3><span data-i18n="card.minimax.title">MiniMax 用量</span><span class="en" data-i18n="card.minimax.alt">MiniMax usage</span></h3>
             <p class="pkg">dsh-plugin-minimax-usage</p>
-            <p>在输入框的模型名旁显示 MiniMax 的 5 小时限额与周限额，点开看明细。</p>
+            <p data-i18n="card.minimax.description">在输入框的模型名旁显示 MiniMax 的 5 小时限额与周限额，点开看明细。</p>
             <div class="card-foot">
               <a href="https://github.com/owenzhao/dsh-plugin-minimax-usage" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-              <button class="copy" type="button" data-copy="dsh plugin --profile desktop add dsh-plugin-minimax-usage">复制安装命令</button>
+              <button class="copy" type="button" data-copy="dsh plugin --profile desktop add dsh-plugin-minimax-usage" data-i18n="action.copyInstall">复制安装命令</button>
             </div>
           </article>
 
@@ -88,12 +89,12 @@
               <img src="icons/model-quick-select.svg" alt="" width="46" height="46">
               <span class="num">04 / 06</span>
             </div>
-            <h3>模型快捷选择<span class="en">Model quick select</span></h3>
+            <h3><span data-i18n="card.model.title">模型快捷选择</span><span class="en" data-i18n="card.model.alt">Model quick select</span></h3>
             <p class="pkg">dsh-plugin-model-quick-select</p>
-            <p>把模型菜单换成「置顶」和「常用」，思考强度按模型分别记住。</p>
+            <p data-i18n="card.model.description">把模型菜单换成「置顶」和「常用」，思考强度按模型分别记住。</p>
             <div class="card-foot">
               <a href="https://github.com/owenzhao/dsh-plugin-model-quick-select" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-              <button class="copy" type="button" data-copy="dsh plugin --profile desktop add dsh-plugin-model-quick-select">复制安装命令</button>
+              <button class="copy" type="button" data-copy="dsh plugin --profile desktop add dsh-plugin-model-quick-select" data-i18n="action.copyInstall">复制安装命令</button>
             </div>
           </article>
 
@@ -102,12 +103,12 @@
               <img src="icons/reply-language.svg" alt="" width="46" height="46">
               <span class="num">05 / 06</span>
             </div>
-            <h3>回复语言<span class="en">Reply language</span></h3>
+            <h3><span data-i18n="card.language.title">回复语言</span><span class="en" data-i18n="card.language.alt">Reply language</span></h3>
             <p class="pkg">dsh-plugin-reply-language</p>
-            <p>让「设置 → 语言」也决定模型的回复语言，界面和回答不再各说各的。</p>
+            <p data-i18n="card.language.description">让「设置 → 语言」也决定模型的回复语言，界面和回答不再各说各的。</p>
             <div class="card-foot">
               <a href="https://github.com/owenzhao/dsh-plugin-reply-language" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-              <button class="copy" type="button" data-copy="dsh plugin --profile desktop add dsh-plugin-reply-language">复制安装命令</button>
+              <button class="copy" type="button" data-copy="dsh plugin --profile desktop add dsh-plugin-reply-language" data-i18n="action.copyInstall">复制安装命令</button>
             </div>
           </article>
 
@@ -116,12 +117,12 @@
               <img src="icons/session-tags.svg" alt="" width="46" height="46">
               <span class="num">06 / 06</span>
             </div>
-            <h3>会话标签<span class="en">Session tags</span></h3>
+            <h3><span data-i18n="card.tags.title">会话标签</span><span class="en" data-i18n="card.tags.alt">Session tags</span></h3>
             <p class="pkg">dsh-plugin-session-tags</p>
-            <p>给会话打彩色标签：名字和颜色一套定义，跨窗口和设备同步。</p>
+            <p data-i18n="card.tags.description">给会话打彩色标签：名字和颜色一套定义，跨窗口和设备同步。</p>
             <div class="card-foot">
               <a href="https://github.com/owenzhao/dsh-plugin-session-tags" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-              <button class="copy" type="button" data-copy="dsh plugin --profile desktop add dsh-plugin-session-tags">复制安装命令</button>
+              <button class="copy" type="button" data-copy="dsh plugin --profile desktop add dsh-plugin-session-tags" data-i18n="action.copyInstall">复制安装命令</button>
             </div>
           </article>
         </div>
@@ -130,20 +131,20 @@
       <section class="index-block" id="index" aria-labelledby="index-title">
         <div>
           <p class="eyebrow">Plugin index · format 1</p>
-          <h2 id="index-title">在「发现」里一次看到全部</h2>
-          <p>在 DSH 的插件页打开实验性的「自定义插件索引」，然后到「发现 → 添加索引源」贴上这个地址。</p>
+          <h2 id="index-title" data-i18n="index.title">在「发现」里一次看到全部</h2>
+          <p data-i18n="index.body">在 DSH 的插件页打开实验性的「自定义插件索引」，然后到「发现 → 添加索引源」贴上这个地址。</p>
         </div>
         <div>
           <code class="index-code">https://owenzhao.github.io/dsh-plugins/index.json</code>
-          <button class="copy" type="button" data-copy="https://owenzhao.github.io/dsh-plugins/index.json">复制索引地址</button>
+          <button class="copy" type="button" data-copy="https://owenzhao.github.io/dsh-plugins/index.json" data-i18n="action.copyIndex">复制索引地址</button>
         </div>
       </section>
     </main>
 
     <footer>
       <p>© 2026 Zhao Xin · DSH Plugins · MIT</p>
-      <nav aria-label="页脚导航">
-        <a href="https://github.com/owenzhao/dsh-plugins" target="_blank" rel="noopener noreferrer">源仓库</a>
+      <nav aria-label="页脚导航" data-i18n-aria-label="footer.navLabel">
+        <a href="https://github.com/owenzhao/dsh-plugins" target="_blank" rel="noopener noreferrer" data-i18n="footer.source">源仓库</a>
         <a href="https://github.com/topics/dsh-plugin" target="_blank" rel="noopener noreferrer">#dsh-plugin</a>
         <a href="https://github.com/deepseek-ai/deepseek-harness" target="_blank" rel="noopener noreferrer">DeepSeek Harness</a>
       </nav>
@@ -152,19 +153,144 @@
 
   <script>
     (() => {
+      const STRINGS = {
+        zh: {
+          'nav.label': '站点导航',
+          'nav.plugins': '插件',
+          'nav.index': '索引',
+          'nav.github': 'GitHub ↗',
+          'hero.line1': '给 DSH 加一点',
+          'hero.line2': '顺手的插件。',
+          'hero.lede': '六个为 DeepSeek Harness 写的小插件：从回车键、模型菜单和回复语言，到通知、会话标签和 MiniMax 用量。每个独立开源，装一个不绑一套。',
+          'hero.metaLabel': '项目概况',
+          'hero.meta1': '6 个插件',
+          'hero.meta2': 'MIT 许可',
+          'hero.meta3': 'dsh-plugin topic',
+          'plugins.title': '六个插件',
+          'plugins.sub': 'dsh-plugin-* · 各自独立仓库',
+          'card.composer.title': '回车换行',
+          'card.composer.alt': 'Composer Enter',
+          'card.composer.description': '回车只换行，⌘/Ctrl+Enter 发送；也挡住输入法转录触发的误提交。',
+          'card.notify.title': '桌面通知',
+          'card.notify.alt': 'Desktop notifications',
+          'card.notify.description': '一轮跑完、被提问、等我审批时发桌面通知；点通知直接跳到那一轮回复。',
+          'card.minimax.title': 'MiniMax 用量',
+          'card.minimax.alt': 'MiniMax usage',
+          'card.minimax.description': '在输入框的模型名旁显示 MiniMax 的 5 小时限额与周限额，点开看明细。',
+          'card.model.title': '模型快捷选择',
+          'card.model.alt': 'Model quick select',
+          'card.model.description': '把模型菜单换成「置顶」和「常用」，思考强度按模型分别记住。',
+          'card.language.title': '回复语言',
+          'card.language.alt': 'Reply language',
+          'card.language.description': '让「设置 → 语言」也决定模型的回复语言，界面和回答不再各说各的。',
+          'card.tags.title': '会话标签',
+          'card.tags.alt': 'Session tags',
+          'card.tags.description': '给会话打彩色标签：名字和颜色一套定义，跨窗口和设备同步。',
+          'action.copyInstall': '复制安装命令',
+          'action.copyIndex': '复制索引地址',
+          'action.copied': '已复制',
+          'action.copyFailed': '复制失败',
+          'index.title': '在「发现」里一次看到全部',
+          'index.body': '在 DSH 的插件页打开实验性的「自定义插件索引」，然后到「发现 → 添加索引源」贴上这个地址。',
+          'footer.navLabel': '页脚导航',
+          'footer.source': '源仓库',
+          'meta.description': 'DeepSeek Harness 插件：桌面通知、会话标签、模型快捷选择、回复语言、MiniMax 用量、回车换行。',
+          'meta.ogDescription': '六个为 DeepSeek Harness 写的小插件。'
+        },
+        en: {
+          'nav.label': 'Site navigation',
+          'nav.plugins': 'Plugins',
+          'nav.index': 'Index',
+          'nav.github': 'GitHub ↗',
+          'hero.line1': 'Small plugins that make',
+          'hero.line2': 'DSH feel right.',
+          'hero.lede': 'Six small plugins for DeepSeek Harness: from the Enter key, model menu and reply language to notifications, session tags and MiniMax usage. Each is a separate open-source repo — install one without the rest.',
+          'hero.metaLabel': 'Project facts',
+          'hero.meta1': '6 plugins',
+          'hero.meta2': 'MIT license',
+          'hero.meta3': 'dsh-plugin topic',
+          'plugins.title': 'Six plugins',
+          'plugins.sub': 'dsh-plugin-* · one repo each',
+          'card.composer.title': 'Composer Enter',
+          'card.composer.alt': '回车换行',
+          'card.composer.description': 'A bare Enter inserts a line break, ⌘/Ctrl+Enter sends; also guards against stray IME submissions.',
+          'card.notify.title': 'Desktop notifications',
+          'card.notify.alt': '桌面通知',
+          'card.notify.description': 'Desktop notifications for a finished turn, a pending question or an approval — click one to jump straight to that reply.',
+          'card.minimax.title': 'MiniMax usage',
+          'card.minimax.alt': 'MiniMax 用量',
+          'card.minimax.description': 'Shows MiniMax usage next to the model name in the DSH composer: the 5-hour and weekly limits.',
+          'card.model.title': 'Model quick select',
+          'card.model.alt': '模型快捷选择',
+          'card.model.description': 'A model menu with Pinned and Frequently used sections on top; reasoning effort is remembered per model.',
+          'card.language.title': 'Reply language',
+          'card.language.alt': '回复语言',
+          'card.language.description': "Makes the language chosen in Settings govern the model's reply language too.",
+          'card.tags.title': 'Session tags',
+          'card.tags.alt': '会话标签',
+          'card.tags.description': 'Coloured session tags defined as a named set, synced across windows and devices.',
+          'action.copyInstall': 'Copy install command',
+          'action.copyIndex': 'Copy index URL',
+          'action.copied': 'Copied',
+          'action.copyFailed': 'Copy failed',
+          'index.title': 'See all of them in Discover',
+          'index.body': 'Open the experimental Custom plugin indexes bundle on the Plugins page, then paste this URL under Discover → Add index source.',
+          'footer.navLabel': 'Footer navigation',
+          'footer.source': 'Source repo',
+          'meta.description': 'DeepSeek Harness plugins: desktop notifications, session tags, model quick select, reply language, MiniMax usage and composer Enter.',
+          'meta.ogDescription': 'Six small plugins for DeepSeek Harness.'
+        }
+      };
+      const LANG_KEY = 'dsh-plugins.lang';
+      const params = new URLSearchParams(window.location.search);
+      const param = params.get('lang');
+      let saved;
+      try { saved = window.localStorage.getItem(LANG_KEY); } catch (error) {}
+      let lang = param === 'en' || param === 'zh'
+        ? param
+        : saved === 'en' || saved === 'zh'
+          ? saved
+          : (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+
+      function applyLanguage(next, remember = true) {
+        lang = next === 'en' ? 'en' : 'zh';
+        const strings = STRINGS[lang];
+        document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+        for (const node of document.querySelectorAll('[data-i18n]')) node.textContent = strings[node.dataset.i18n];
+        for (const node of document.querySelectorAll('[data-i18n-aria-label]')) node.setAttribute('aria-label', strings[node.dataset.i18nAriaLabel]);
+        document.getElementById('page-description').content = strings['meta.description'];
+        document.getElementById('og-description').content = strings['meta.ogDescription'];
+        const toggle = document.getElementById('lang-toggle');
+        toggle.textContent = lang === 'en' ? '中文' : 'EN';
+        toggle.setAttribute('aria-label', lang === 'en' ? '切换到中文' : 'Switch to English');
+        if (remember) {
+          try { window.localStorage.setItem(LANG_KEY, lang); } catch (error) {}
+          const url = new URL(window.location.href);
+          url.searchParams.set('lang', lang);
+          window.history.replaceState(null, '', url);
+        }
+      }
+
       for (const button of document.querySelectorAll('button[data-copy]')) {
         button.addEventListener('click', async () => {
-          const original = button.textContent
+          const strings = STRINGS[lang];
           try {
-            await navigator.clipboard.writeText(button.dataset.copy)
-            button.textContent = '已复制'
-          } catch {
-            button.textContent = '复制失败'
+            await navigator.clipboard.writeText(button.dataset.copy);
+            button.textContent = strings['action.copied'];
+          } catch (error) {
+            button.textContent = strings['action.copyFailed'];
           }
-          setTimeout(() => { button.textContent = original }, 1400)
-        })
+          const key = button.dataset.i18n;
+          setTimeout(() => { if (button.dataset.i18n === key) button.textContent = STRINGS[lang][key]; }, 1400);
+        });
       }
-    })()
+
+      document.getElementById('lang-toggle').addEventListener('click', () => {
+        applyLanguage(lang === 'zh' ? 'en' : 'zh');
+      });
+
+      applyLanguage(lang, false);
+    })();
   </script>
 </body>
 </html>

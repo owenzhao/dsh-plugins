@@ -4,7 +4,7 @@
 
 Plugins I made for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). Each plugin has its own repository and is MIT-licensed.
 
-**Online hub → [owenzhao.github.io/dsh-plugins](https://owenzhao.github.io/dsh-plugins/)**
+**Online hub → [owenzhao.github.io/dsh-plugins](https://owenzhao.github.io/dsh-plugins/)** · switch 中文 / English at the top right. The plugins' UI follows DSH's Settings → Language.
 
 | Plugin | What it does |
 | --- | --- |
