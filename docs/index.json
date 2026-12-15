@@ -53,11 +53,11 @@
       "versions": [
         {
           "version": "0.1.1",
-          "publishTimestamp": 1797289655,
+          "publishTimestamp": 1797298482,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-composer-enter",
-            "commit": "ad6aea22f8b704a58b232be356dd3a228e2715da"
+            "commit": "11846168aa9d84b28053b034292d3cf4d4ccddd5"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -87,11 +87,11 @@
       "versions": [
         {
           "version": "0.4.5",
-          "publishTimestamp": 1797289655,
+          "publishTimestamp": 1797298482,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-desktop-notify",
-            "commit": "05ab3edc88f41daa73caa43d11c95928acf432f4"
+            "commit": "4ad7a16cc470448a838518890970e41348e99d86"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -121,11 +121,11 @@
       "versions": [
         {
           "version": "0.1.2",
-          "publishTimestamp": 1797289655,
+          "publishTimestamp": 1797298482,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-minimax-usage",
-            "commit": "63ea3669198c8a016fcd54e5acfa62e4b7b2eae8"
+            "commit": "d52980be67ddec8546f04f8374d2aed652e71ddb"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -155,11 +155,11 @@
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1797288351,
+          "publishTimestamp": 1797298482,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-model-quick-select",
-            "commit": "1729c73f49d000034eafaef9271bbd23ac327119"
+            "commit": "97e1b3f5972b25f542427fe2b58109760e5303f5"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -189,11 +189,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797288351,
+          "publishTimestamp": 1797298482,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-reply-language",
-            "commit": "566d8d9ab0c047a2354a70da1bc0ec53098de297"
+            "commit": "45da8f84374aaaa2b78182f2883a769d139eabf5"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -223,11 +223,11 @@
       "versions": [
         {
           "version": "0.4.2",
-          "publishTimestamp": 1797289848,
+          "publishTimestamp": 1797298482,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-session-tags",
-            "commit": "bbe02f3afa48aabc4645bef808e396c248073a83"
+            "commit": "916c6dd41f1823d0e1902da0c08c92362d5be309"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
