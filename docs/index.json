@@ -1,8 +1,8 @@
 {
   "format": 1,
   "title": {
-    "en": "DSH Plugins by Owen Zhao",
-    "zh": "DSH 插件 · Owen Zhao"
+    "en": "Owen's DSH Plugins",
+    "zh": "Owen 的 DSH 插件"
   },
   "description": {
     "en": "Six small plugins for DeepSeek Harness.",
@@ -32,7 +32,7 @@
   },
   "plugins": [
     {
-      "name": "dsh-plugin-composer-enter",
+      "name": "@owenzhao/dsh-composer-enter",
       "title": {
         "en": "Composer Enter",
         "zh": "回车换行"
@@ -42,22 +42,31 @@
         "zh": "回车只换行，⌘/Ctrl+Enter 发送；也挡住输入法转录触发的误提交。"
       },
       "icon": "icons/composer-enter.svg",
-      "author": "Zhao Xin",
+      "author": "Owen Zhao（肇鑫）",
       "homepage": "https://owenzhao.github.io/dsh-plugins/#dsh-plugin-composer-enter",
       "repository": {
         "url": "https://github.com/owenzhao/dsh-plugin-composer-enter"
       },
       "metadata": {
-        "category": "interface"
+        "category": "interface",
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "plugin",
+          "composer",
+          "keyboard",
+          "owen",
+          "owen zhao"
+        ]
       },
       "versions": [
         {
           "version": "0.1.1",
-          "publishTimestamp": 1797298482,
+          "publishTimestamp": 1797299823,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-composer-enter",
-            "commit": "11846168aa9d84b28053b034292d3cf4d4ccddd5"
+            "commit": "d551962bfeea124733e4acec5b521bfaa2a38674"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -66,7 +75,7 @@
       ]
     },
     {
-      "name": "dsh-plugin-desktop-notify",
+      "name": "@owenzhao/dsh-desktop-notify",
       "title": {
         "en": "Desktop notifications",
         "zh": "桌面通知"
@@ -76,22 +85,33 @@
         "zh": "一轮跑完、被提问、等我审批时发桌面通知；点通知直接跳到那一轮回复。"
       },
       "icon": "icons/desktop-notify.svg",
-      "author": "Zhao Xin",
+      "author": "Owen Zhao（肇鑫）",
       "homepage": "https://owenzhao.github.io/dsh-plugins/#dsh-plugin-desktop-notify",
       "repository": {
         "url": "https://github.com/owenzhao/dsh-plugin-desktop-notify"
       },
       "metadata": {
-        "category": "interface"
+        "category": "interface",
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "plugin",
+          "notifications",
+          "macos",
+          "android",
+          "mobile",
+          "owen",
+          "owen zhao"
+        ]
       },
       "versions": [
         {
           "version": "0.4.5",
-          "publishTimestamp": 1797298482,
+          "publishTimestamp": 1797299826,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-desktop-notify",
-            "commit": "4ad7a16cc470448a838518890970e41348e99d86"
+            "commit": "0610261dba1358027b842016256439ab4305aeac"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -100,7 +120,7 @@
       ]
     },
     {
-      "name": "dsh-plugin-minimax-usage",
+      "name": "@owenzhao/dsh-minimax-usage",
       "title": {
         "en": "MiniMax usage",
         "zh": "MiniMax 用量"
@@ -110,22 +130,32 @@
         "zh": "在输入框的模型名旁显示 MiniMax 用量：5 小时限额与周限额。"
       },
       "icon": "icons/minimax-usage.svg",
-      "author": "Zhao Xin",
+      "author": "Owen Zhao（肇鑫）",
       "homepage": "https://owenzhao.github.io/dsh-plugins/#dsh-plugin-minimax-usage",
       "repository": {
         "url": "https://github.com/owenzhao/dsh-plugin-minimax-usage"
       },
       "metadata": {
-        "category": "usage"
+        "category": "usage",
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "plugin",
+          "minimax",
+          "usage",
+          "quota",
+          "owen",
+          "owen zhao"
+        ]
       },
       "versions": [
         {
           "version": "0.1.2",
-          "publishTimestamp": 1797298482,
+          "publishTimestamp": 1797299828,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-minimax-usage",
-            "commit": "d52980be67ddec8546f04f8374d2aed652e71ddb"
+            "commit": "38af4f71b32aa65b35a10fc5c877f68a896f6297"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -134,7 +164,7 @@
       ]
     },
     {
-      "name": "dsh-plugin-model-quick-select",
+      "name": "@owenzhao/dsh-model-quick-select",
       "title": {
         "en": "Model quick select",
         "zh": "模型快捷选择"
@@ -144,22 +174,31 @@
         "zh": "把模型菜单换成「置顶」和「常用」，思考强度按模型分别记住。"
       },
       "icon": "icons/model-quick-select.svg",
-      "author": "Zhao Xin",
+      "author": "Owen Zhao（肇鑫）",
       "homepage": "https://owenzhao.github.io/dsh-plugins/#dsh-plugin-model-quick-select",
       "repository": {
         "url": "https://github.com/owenzhao/dsh-plugin-model-quick-select"
       },
       "metadata": {
-        "category": "interface"
+        "category": "interface",
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "plugin",
+          "model",
+          "reasoning-effort",
+          "owen",
+          "owen zhao"
+        ]
       },
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1797298482,
+          "publishTimestamp": 1797299830,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-model-quick-select",
-            "commit": "97e1b3f5972b25f542427fe2b58109760e5303f5"
+            "commit": "169fdecfb9f764a6d92a1936606e0eef74dfce3f"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -168,7 +207,7 @@
       ]
     },
     {
-      "name": "dsh-plugin-reply-language",
+      "name": "@owenzhao/dsh-reply-language",
       "title": {
         "en": "Reply language",
         "zh": "回复语言"
@@ -178,22 +217,32 @@
         "zh": "让「设置 → 语言」也决定模型的回复语言。"
       },
       "icon": "icons/reply-language.svg",
-      "author": "Zhao Xin",
+      "author": "Owen Zhao（肇鑫）",
       "homepage": "https://owenzhao.github.io/dsh-plugins/#dsh-plugin-reply-language",
       "repository": {
         "url": "https://github.com/owenzhao/dsh-plugin-reply-language"
       },
       "metadata": {
-        "category": "workflow"
+        "category": "workflow",
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "plugin",
+          "language",
+          "i18n",
+          "prompt",
+          "owen",
+          "owen zhao"
+        ]
       },
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797298482,
+          "publishTimestamp": 1797299832,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-reply-language",
-            "commit": "45da8f84374aaaa2b78182f2883a769d139eabf5"
+            "commit": "2351b390749d14c7a472adf2b58532e7a0c920a1"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -202,7 +251,7 @@
       ]
     },
     {
-      "name": "dsh-plugin-session-tags",
+      "name": "@owenzhao/dsh-session-tags",
       "title": {
         "en": "Session tags",
         "zh": "会话标签"
@@ -212,22 +261,32 @@
         "zh": "给会话打彩色标签：名字和颜色一套定义，跨窗口和设备同步。"
       },
       "icon": "icons/session-tags.svg",
-      "author": "Zhao Xin",
+      "author": "Owen Zhao（肇鑫）",
       "homepage": "https://owenzhao.github.io/dsh-plugins/#dsh-plugin-session-tags",
       "repository": {
         "url": "https://github.com/owenzhao/dsh-plugin-session-tags"
       },
       "metadata": {
-        "category": "workflow"
+        "category": "workflow",
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "plugin",
+          "session",
+          "tags",
+          "sidebar",
+          "owen",
+          "owen zhao"
+        ]
       },
       "versions": [
         {
           "version": "0.4.2",
-          "publishTimestamp": 1797298482,
+          "publishTimestamp": 1797299834,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-session-tags",
-            "commit": "916c6dd41f1823d0e1902da0c08c92362d5be309"
+            "commit": "f1ba2a4e2a8138656a964ef62fc121dc0a9fef2d"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"

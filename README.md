@@ -1,4 +1,4 @@
-# DSH Plugins
+# Owen's DSH Plugins
 
 [English](./README.en.md) | 简体中文
 
@@ -8,12 +8,12 @@
 
 | 插件 | 做什么 |
 | --- | --- |
-| [**dsh-plugin-composer-enter**](https://github.com/owenzhao/dsh-plugin-composer-enter) | 回车只换行，⌘/Ctrl+Enter 发送；也挡住输入法转录触发的误提交。 |
-| [**dsh-plugin-desktop-notify**](https://github.com/owenzhao/dsh-plugin-desktop-notify) | 一轮跑完、被提问、等我审批时发桌面通知，点通知直接跳到那一轮回复。 |
-| [**dsh-plugin-minimax-usage**](https://github.com/owenzhao/dsh-plugin-minimax-usage) | 在输入框的模型名旁显示 MiniMax 的 5 小时限额与周限额。 |
-| [**dsh-plugin-model-quick-select**](https://github.com/owenzhao/dsh-plugin-model-quick-select) | 把模型菜单换成「置顶」和「常用」，思考强度按模型分别记住。 |
-| [**dsh-plugin-reply-language**](https://github.com/owenzhao/dsh-plugin-reply-language) | 让「设置 → 语言」也决定模型的回复语言。 |
-| [**dsh-plugin-session-tags**](https://github.com/owenzhao/dsh-plugin-session-tags) | 给会话打彩色标签：名字和颜色一套定义，跨窗口和设备同步。 |
+| [**@owenzhao/dsh-composer-enter**](https://github.com/owenzhao/dsh-plugin-composer-enter) | 回车只换行，⌘/Ctrl+Enter 发送；也挡住输入法转录触发的误提交。 |
+| [**@owenzhao/dsh-desktop-notify**](https://github.com/owenzhao/dsh-plugin-desktop-notify) | 一轮跑完、被提问、等我审批时发桌面通知，点通知直接跳到那一轮回复。 |
+| [**@owenzhao/dsh-minimax-usage**](https://github.com/owenzhao/dsh-plugin-minimax-usage) | 在输入框的模型名旁显示 MiniMax 的 5 小时限额与周限额。 |
+| [**@owenzhao/dsh-model-quick-select**](https://github.com/owenzhao/dsh-plugin-model-quick-select) | 把模型菜单换成「置顶」和「常用」，思考强度按模型分别记住。 |
+| [**@owenzhao/dsh-reply-language**](https://github.com/owenzhao/dsh-plugin-reply-language) | 让「设置 → 语言」也决定模型的回复语言。 |
+| [**@owenzhao/dsh-session-tags**](https://github.com/owenzhao/dsh-plugin-session-tags) | 给会话打彩色标签：名字和颜色一套定义，跨窗口和设备同步。 |
 
 ## 安装
 
