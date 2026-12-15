@@ -17,10 +17,10 @@
 
 ## 安装
 
-在 DSH 的 **插件** 页面点安装，填 GitHub 仓库地址；或者用命令行（把 `<profile>` 换成你在用的 profile）：
+在 DSH 的 **插件** 页面点安装，填包名 `@owenzhao_is_here/dsh-composer-enter`；或者用命令行（把 `<profile>` 换成你在用的 profile）：
 
 ```sh
-dsh plugin --profile <profile> add github:owenzhao/dsh-plugin-composer-enter
+dsh plugin --profile <profile> add @owenzhao_is_here/dsh-composer-enter
 ```
 
 每个插件的 README 都有自己更详细的安装说明。
@@ -33,7 +33,7 @@ dsh plugin --profile <profile> add github:owenzhao/dsh-plugin-composer-enter
 https://owenzhao.github.io/dsh-plugins/index.json
 ```
 
-在 **插件** 页打开实验性的 **自定义插件索引**，然后到 **发现 → 添加索引源** 填上这个地址，就能一次看到这 6 个插件。索引里的版本直接指向各仓库的 Git commit。
+在 **插件** 页打开实验性的 **自定义插件索引**，然后到 **发现 → 添加索引源** 填上这个地址，就能一次看到这 6 个插件。索引里的版本直接来自 npm。
 
 ## 许可
 

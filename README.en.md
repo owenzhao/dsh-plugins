@@ -17,10 +17,10 @@ Plugins I made for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-ha
 
 ## Install
 
-Open the **Plugins** page in DSH, choose install and enter the GitHub repository URL. Or use the command line (replace `<profile>` with your profile name):
+Open the **Plugins** page in DSH, choose install and enter the package name `@owenzhao_is_here/dsh-composer-enter`. Or use the command line (replace `<profile>` with your profile name):
 
 ```sh
-dsh plugin --profile <profile> add github:owenzhao/dsh-plugin-composer-enter
+dsh plugin --profile <profile> add @owenzhao_is_here/dsh-composer-enter
 ```
 
 Each plugin's README has its own detailed installation notes.
@@ -33,7 +33,7 @@ This repository also publishes a DSH plugin index (format 1):
 https://owenzhao.github.io/dsh-plugins/index.json
 ```
 
-Turn on the experimental **Custom plugin indexes** bundle on the **Plugins** page, then add the URL under **Discover → Add index source**. It lists all six plugins; every version points at a Git commit in its own repository.
+Turn on the experimental **Custom plugin indexes** bundle on the **Plugins** page, then add the URL under **Discover → Add index source**. It lists all six plugins; every version comes from npm.
 
 ## License
 
