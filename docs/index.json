@@ -32,7 +32,7 @@
   },
   "plugins": [
     {
-      "name": "@owenzhao/dsh-composer-enter",
+      "name": "@owenzhao_is_here/dsh-composer-enter",
       "title": {
         "en": "Composer Enter",
         "zh": "回车换行"
@@ -62,11 +62,11 @@
       "versions": [
         {
           "version": "0.1.1",
-          "publishTimestamp": 1797299823,
+          "publishTimestamp": 1797300965,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-composer-enter",
-            "commit": "d551962bfeea124733e4acec5b521bfaa2a38674"
+            "commit": "26b60e41894afda7b4d7f0c92ac0490365e1b37f"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "name": "@owenzhao/dsh-desktop-notify",
+      "name": "@owenzhao_is_here/dsh-desktop-notify",
       "title": {
         "en": "Desktop notifications",
         "zh": "桌面通知"
@@ -107,11 +107,11 @@
       "versions": [
         {
           "version": "0.4.5",
-          "publishTimestamp": 1797299826,
+          "publishTimestamp": 1797300968,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-desktop-notify",
-            "commit": "0610261dba1358027b842016256439ab4305aeac"
+            "commit": "39f7c65b6d1f34a191859c9ce3fbfd592fea40bb"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -120,7 +120,7 @@
       ]
     },
     {
-      "name": "@owenzhao/dsh-minimax-usage",
+      "name": "@owenzhao_is_here/dsh-minimax-usage",
       "title": {
         "en": "MiniMax usage",
         "zh": "MiniMax 用量"
@@ -151,11 +151,11 @@
       "versions": [
         {
           "version": "0.1.2",
-          "publishTimestamp": 1797299828,
+          "publishTimestamp": 1797300972,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-minimax-usage",
-            "commit": "38af4f71b32aa65b35a10fc5c877f68a896f6297"
+            "commit": "dc35cc299d93afc73eb09ab5b275677010e1fe57"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -164,7 +164,7 @@
       ]
     },
     {
-      "name": "@owenzhao/dsh-model-quick-select",
+      "name": "@owenzhao_is_here/dsh-model-quick-select",
       "title": {
         "en": "Model quick select",
         "zh": "模型快捷选择"
@@ -194,11 +194,11 @@
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1797299830,
+          "publishTimestamp": 1797300975,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-model-quick-select",
-            "commit": "169fdecfb9f764a6d92a1936606e0eef74dfce3f"
+            "commit": "9dab11c8ffc240304eec6b0f37f96933df3f01a6"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -207,7 +207,7 @@
       ]
     },
     {
-      "name": "@owenzhao/dsh-reply-language",
+      "name": "@owenzhao_is_here/dsh-reply-language",
       "title": {
         "en": "Reply language",
         "zh": "回复语言"
@@ -238,11 +238,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797299832,
+          "publishTimestamp": 1797300979,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-reply-language",
-            "commit": "2351b390749d14c7a472adf2b58532e7a0c920a1"
+            "commit": "b816733d5c4552da2a20164ff7bf411816d972f9"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
@@ -251,7 +251,7 @@
       ]
     },
     {
-      "name": "@owenzhao/dsh-session-tags",
+      "name": "@owenzhao_is_here/dsh-session-tags",
       "title": {
         "en": "Session tags",
         "zh": "会话标签"
@@ -282,11 +282,11 @@
       "versions": [
         {
           "version": "0.4.2",
-          "publishTimestamp": 1797299834,
+          "publishTimestamp": 1797300982,
           "source": {
             "type": "git",
             "url": "https://github.com/owenzhao/dsh-plugin-session-tags",
-            "commit": "f1ba2a4e2a8138656a964ef62fc121dc0a9fef2d"
+            "commit": "6aa81a3ffa21adb831710fd8db3d193582fa6806"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"

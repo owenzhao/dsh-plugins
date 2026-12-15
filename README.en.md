@@ -8,12 +8,12 @@ Plugins I made for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-ha
 
 | Plugin | What it does |
 | --- | --- |
-| [**@owenzhao/dsh-composer-enter**](https://github.com/owenzhao/dsh-plugin-composer-enter) | Enter inserts a line break; Cmd/Ctrl+Enter sends. Also blocks the stray IME submissions. |
-| [**@owenzhao/dsh-desktop-notify**](https://github.com/owenzhao/dsh-plugin-desktop-notify) | Desktop notifications for a finished turn, a pending question or an approval — click to jump straight to that reply. |
-| [**@owenzhao/dsh-minimax-usage**](https://github.com/owenzhao/dsh-plugin-minimax-usage) | Shows the MiniMax 5-hour and weekly quotas next to the composer model name. |
-| [**@owenzhao/dsh-model-quick-select**](https://github.com/owenzhao/dsh-plugin-model-quick-select) | Replaces the model menu with Pinned and Frequently used sections and remembers reasoning effort per model. |
-| [**@owenzhao/dsh-reply-language**](https://github.com/owenzhao/dsh-plugin-reply-language) | Makes the language chosen in Settings govern the model's reply language too. |
-| [**@owenzhao/dsh-session-tags**](https://github.com/owenzhao/dsh-plugin-session-tags) | Coloured session tags defined as a named set, synced across windows and devices. |
+| [**@owenzhao_is_here/dsh-composer-enter**](https://github.com/owenzhao/dsh-plugin-composer-enter) | Enter inserts a line break; Cmd/Ctrl+Enter sends. Also blocks the stray IME submissions. |
+| [**@owenzhao_is_here/dsh-desktop-notify**](https://github.com/owenzhao/dsh-plugin-desktop-notify) | Desktop notifications for a finished turn, a pending question or an approval — click to jump straight to that reply. |
+| [**@owenzhao_is_here/dsh-minimax-usage**](https://github.com/owenzhao/dsh-plugin-minimax-usage) | Shows the MiniMax 5-hour and weekly quotas next to the composer model name. |
+| [**@owenzhao_is_here/dsh-model-quick-select**](https://github.com/owenzhao/dsh-plugin-model-quick-select) | Replaces the model menu with Pinned and Frequently used sections and remembers reasoning effort per model. |
+| [**@owenzhao_is_here/dsh-reply-language**](https://github.com/owenzhao/dsh-plugin-reply-language) | Makes the language chosen in Settings govern the model's reply language too. |
+| [**@owenzhao_is_here/dsh-session-tags**](https://github.com/owenzhao/dsh-plugin-session-tags) | Coloured session tags defined as a named set, synced across windows and devices. |
 
 ## Install
 
