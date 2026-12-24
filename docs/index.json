@@ -38,8 +38,8 @@
         "zh": "回车换行"
       },
       "description": {
-        "en": "A bare Enter inserts a line break, Cmd/Ctrl+Enter sends; also guards against stray IME submissions.",
-        "zh": "回车只换行，⌘/Ctrl+Enter 发送；也挡住输入法转录触发的误提交。"
+        "en": "A bare Enter inserts a line break, Cmd/Ctrl+Enter sends; also guards against stray IME submissions and keeps multi-paragraph voice dictations whole.",
+        "zh": "回车只换行，⌘/Ctrl+Enter 发送；也挡住输入法转录触发的误提交，语音听写的多段内容整段保留。"
       },
       "icon": "icons/composer-enter.svg",
       "author": "Owen Zhao（肇鑫）",
@@ -61,8 +61,8 @@
       },
       "versions": [
         {
-          "version": "0.1.2",
-          "publishTimestamp": 1797303461,
+          "version": "0.1.3",
+          "publishTimestamp": 1798071322,
           "source": {
             "type": "npm"
           },
@@ -79,8 +79,8 @@
         "zh": "桌面通知"
       },
       "description": {
-        "en": "Desktop notifications for a finished turn, a pending question or an approval — click to jump to that reply.",
-        "zh": "一轮跑完、被提问、等我审批时发桌面通知；点通知直接跳到那一轮回复。"
+        "en": "Desktop notifications for a finished turn, a pending question or an approval — click to jump to that reply, and a question's notification withdraws once it settles.",
+        "zh": "一轮跑完、被提问、等我审批时发桌面通知；点通知直接跳到那一轮回复，问题落定后通知自动撤掉。"
       },
       "icon": "icons/desktop-notify.svg",
       "author": "Owen Zhao（肇鑫）",
@@ -104,8 +104,8 @@
       },
       "versions": [
         {
-          "version": "0.4.6",
-          "publishTimestamp": 1797303465,
+          "version": "0.5.0",
+          "publishTimestamp": 1798085755,
           "source": {
             "type": "npm"
           },
@@ -122,8 +122,8 @@
         "zh": "MiniMax 用量"
       },
       "description": {
-        "en": "Shows MiniMax usage next to the model name in the DSH composer: the 5-hour and weekly limits.",
-        "zh": "在输入框的模型名旁显示 MiniMax 用量：5 小时限额与周限额。"
+        "en": "Shows MiniMax usage next to the model name in the DSH composer: the 5-hour and weekly limits, with retries that heal a failed read on its own.",
+        "zh": "在输入框的模型名旁显示 MiniMax 的 5 小时限额与周限额，点开看明细；读取失败会自行重试。"
       },
       "icon": "icons/minimax-usage.svg",
       "author": "Owen Zhao（肇鑫）",
@@ -146,8 +146,8 @@
       },
       "versions": [
         {
-          "version": "0.1.4",
-          "publishTimestamp": 1797304570,
+          "version": "0.1.6",
+          "publishTimestamp": 1798075572,
           "source": {
             "type": "npm"
           },
@@ -164,8 +164,8 @@
         "zh": "模型快捷选择"
       },
       "description": {
-        "en": "A model menu with Pinned and Frequently used sections on top; reasoning effort is remembered per model.",
-        "zh": "把模型菜单换成「置顶」和「常用」，思考强度按模型分别记住。"
+        "en": "A model menu with Pinned and Frequently used sections on top; reasoning effort is remembered per model; DeepSeek official models are colored by the price period.",
+        "zh": "把模型菜单换成「置顶」和「常用」，思考强度按模型分别记住；DeepSeek 官方模型按价格时段着色。"
       },
       "icon": "icons/model-quick-select.svg",
       "author": "Owen Zhao（肇鑫）",
@@ -187,8 +187,8 @@
       },
       "versions": [
         {
-          "version": "0.2.1",
-          "publishTimestamp": 1797303593,
+          "version": "0.2.3",
+          "publishTimestamp": 1797590184,
           "source": {
             "type": "npm"
           },
@@ -247,8 +247,8 @@
         "zh": "会话标签"
       },
       "description": {
-        "en": "Coloured session tags defined as a named set and synced across windows and devices.",
-        "zh": "给会话打彩色标签：名字和颜色一套定义，跨窗口和设备同步。"
+        "en": "Coloured session tags defined as a named set and synced across windows and devices; a locked tag skips automatic tagging.",
+        "zh": "给会话打彩色标签：名字和颜色一套定义，跨窗口和设备同步；锁定的标签跳过自动判定。"
       },
       "icon": "icons/session-tags.svg",
       "author": "Owen Zhao（肇鑫）",
@@ -271,8 +271,8 @@
       },
       "versions": [
         {
-          "version": "0.4.3",
-          "publishTimestamp": 1797303542,
+          "version": "0.4.4",
+          "publishTimestamp": 1798101080,
           "source": {
             "type": "npm"
           },
