@@ -205,8 +205,8 @@
         "zh": "回复语言"
       },
       "description": {
-        "en": "Makes the language chosen in Settings govern the model's reply language too.",
-        "zh": "让「设置 → 语言」也决定模型的回复语言。"
+        "en": "Makes the language chosen in Settings govern the model's reply language too; the rule sits at the end of the system prompt and covers progress notes between tool calls, final answers, and the reasoning shown in the Thinking section.",
+        "zh": "让「设置 → 语言」也决定模型的回复语言；这段规则排在系统提示的最后，同时约束工具调用之间的进度说明、最终答复和显示在「思考」里的推理。"
       },
       "icon": "icons/reply-language.svg",
       "author": "Owen Zhao（肇鑫）",
@@ -229,8 +229,8 @@
       },
       "versions": [
         {
-          "version": "0.1.2",
-          "publishTimestamp": 1797304577,
+          "version": "0.2.0",
+          "publishTimestamp": 1798103436,
           "source": {
             "type": "npm"
           },
