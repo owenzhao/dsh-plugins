@@ -79,8 +79,8 @@
         "zh": "桌面通知"
       },
       "description": {
-        "en": "Desktop notifications for a finished turn, a pending question or an approval — click to jump to that reply, and a question's notification withdraws once it settles.",
-        "zh": "一轮跑完、被提问、等我审批时发桌面通知；点通知直接跳到那一轮回复，问题落定后通知自动撤掉。"
+        "en": "Desktop notifications for a finished turn, a pending question, an approval or macOS's screen-recording prompt — click one to jump to that reply, and they withdraw once settled.",
+        "zh": "一轮跑完、被提问、等我审批、macOS 弹出屏幕录制授权时发桌面通知；点通知直接跳到那一轮回复，落定后自动撤掉。"
       },
       "icon": "icons/desktop-notify.svg",
       "author": "Owen Zhao（肇鑫）",
@@ -104,8 +104,8 @@
       },
       "versions": [
         {
-          "version": "0.5.0",
-          "publishTimestamp": 1798085755,
+          "version": "0.6.0",
+          "publishTimestamp": 1798625108,
           "source": {
             "type": "npm"
           },
