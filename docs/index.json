@@ -164,8 +164,8 @@
         "zh": "模型快捷选择"
       },
       "description": {
-        "en": "A model menu with Pinned and Frequently used sections on top; reasoning effort is remembered per model; DeepSeek official models are colored by the price period.",
-        "zh": "把模型菜单换成「置顶」和「常用」，思考强度按模型分别记住；DeepSeek 官方模型按价格时段着色。"
+        "en": "A model menu with Pinned and Frequently used sections on top; reasoning effort is remembered per model; the shipped agent teamwork switch and model badges are included; DeepSeek official models are colored by the price period.",
+        "zh": "把模型菜单换成「置顶」和「常用」，思考强度按模型分别记住；官方后来新增的智能体团队协作和模型角标也一并接上；DeepSeek 官方模型按价格时段着色。"
       },
       "icon": "icons/model-quick-select.svg",
       "author": "Owen Zhao（肇鑫）",
@@ -187,8 +187,8 @@
       },
       "versions": [
         {
-          "version": "0.2.4",
-          "publishTimestamp": 1798349135,
+          "version": "0.3.0",
+          "publishTimestamp": 1798589782,
           "source": {
             "type": "npm"
           },
